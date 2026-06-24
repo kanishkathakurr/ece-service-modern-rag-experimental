@@ -104,12 +104,21 @@ function rerank(query: string, results: RetrievalResult[]) {
           ? 1
           : 0;
 
+      const tocPenalty =
+        text.includes("table of contents") ||
+       text.includes("contents") ||
+       text.includes("references") ||
+       text.includes("appendix")
+         ? -2
+         : 0;
+
       const rerankScore =
         (result.rrfScore ?? 0) +
         result.score +
         termScore +
         phraseBoost +
-        titleBoost;
+        titleBoost +
+        tocPenalty;
 
       return {
         ...result,

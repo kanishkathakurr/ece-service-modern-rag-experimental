@@ -1,0 +1,1265 @@
+{
+  "query": "Why P rather than not P?",
+  "comparisonSummary": {
+    "baselineTopChunk": "chunk_doc_1ef528a0-d2f1-4e80-b42d-4851d8b2c60b_18",
+    "hybridTopChunk": "chunk_doc_1ef528a0-d2f1-4e80-b42d-4851d8b2c60b_12",
+    "baselineTopPreview": "\n✘\n8\n✘\n0\nBeetle\n6\n✘\n2\n✔\n2\nBee\n6\n✔\n5\n✔\n4\nFly\n6\n✘\n5\n✔\n2\nTable 1: A simple lay model for distinguishing common arthropods.\nNow, consider the idealised and simple d",
+    "hybridTopPreview": " local) explanations as a tool and\nprocess for an agent, who we call the explainer, to explain decisions made by itself\nor another agent to a person, who we cal",
+    "improved": true
+  },
+  "comparison": {
+    "baseline": [
+      {
+        "chunkId": "chunk_doc_1ef528a0-d2f1-4e80-b42d-4851d8b2c60b_18",
+        "documentId": "doc_1ef528a0-d2f1-4e80-b42d-4851d8b2c60b",
+        "text": "\n✘\n8\n✘\n0\nBeetle\n6\n✘\n2\n✔\n2\nBee\n6\n✔\n5\n✔\n4\nFly\n6\n✘\n5\n✔\n2\nTable 1: A simple lay model for distinguishing common arthropods.\nNow, consider the idealised and simple dialogue between a human user and ‘ExplA-\ngent’, who is the interactive explanation agent, outlined in Table 2. This dialogue is\nnot intended to be realistic, but is merely illustrative of how a particular explanatory\nagent may interact: responding to posed questions, using mixed modalities — in this\ncase, language and visual images — and being able to answer a range of questions about\nits decision making. This example shows different types of questions being posed, and\ndemonstrates that the explanatory agent will need to keep track of the state of the ex-\nplanation; for example, by noting what it has already told the explainee, and may have\nto infer what the explainee has inferred themselves.\nPerson:\n“Why is image J labelled as a Spider instead of a Beetle?”\nExplAgent:\n“Because the arthropod in image J has eight legs, consistent with those\nin the category Spider, while those in Beetle have six legs.”\nPerson:\n“Why did you infer that the arthropod in image J had eight legs instead\nof six?”\nExplAgent:",
+        "score": 0.1899619,
+        "pageNumbers": [
+          7,
+          8
+        ],
+        "sourceBlocks": [
+          "page_7_block_60",
+          "page_7_block_61",
+          "page_7_block_62",
+          "page_7_block_63",
+          "page_7_block_64",
+          "page_7_block_65",
+          "page_7_block_66",
+          "page_7_block_67",
+          "page_8_block_1",
+          "page_8_block_2",
+          "page_8_block_3",
+          "page_8_block_4",
+          "page_8_block_5",
+          "page_8_block_6",
+          "page_8_block_7",
+          "page_8_block_8",
+          "page_8_block_9"
+        ],
+        "boundingBoxes": [
+          {
+            "pageNumber": 7,
+            "x": 106.3550033569336,
+            "y": 610.2949829101562,
+            "width": 382.1951599121094,
+            "height": 8.95635986328125
+          },
+          {
+            "pageNumber": 7,
+            "x": 106.3550033569336,
+            "y": 622.140380859375,
+            "width": 382.15533447265625,
+            "height": 9.0560302734375
+          },
+          {
+            "pageNumber": 7,
+            "x": 106.3550033569336,
+            "y": 634.2049560546875,
+            "width": 382.205078125,
+            "height": 8.9564208984375
+          },
+          {
+            "pageNumber": 7,
+            "x": 106.3550033569336,
+            "y": 646.0513916015625,
+            "width": 382.27484130859375,
+            "height": 9.06591796875
+          },
+          {
+            "pageNumber": 7,
+            "x": 106.3550033569336,
+            "y": 658.00634765625,
+            "width": 382.2051086425781,
+            "height": 9.06597900390625
+          },
+          {
+            "pageNumber": 7,
+            "x": 106.3550033569336,
+            "y": 669.9613647460938,
+            "width": 382.1952819824219,
+            "height": 9.06597900390625
+          },
+          {
+            "pageNumber": 7,
+            "x": 106.3550033569336,
+            "y": 681.9163818359375,
+            "width": 382.2051086425781,
+            "height": 9.06597900390625
+          },
+          {
+            "pageNumber": 7,
+            "x": 106.3550033569336,
+            "y": 693.8713989257812,
+            "width": 224.44741821289065,
+            "height": 8.95635986328125
+          },
+          {
+            "pageNumber": 8,
+            "x": 115.68000030517578,
+            "y": 146.03497314453125,
+            "width": 32.00983428955078,
+            "height": 8.8468017578125
+          },
+          {
+            "pageNumber": 8,
+            "x": 173.5029296875,
+            "y": 145.8157958984375,
+            "width": 258.92730712890625,
+            "height": 9.16558837890625
+          },
+          {
+            "pageNumber": 8,
+            "x": 115.679931640625,
+            "y": 157.77081298828125,
+            "width": 49.06581115722656,
+            "height": 9.17559814453125
+          },
+          {
+            "pageNumber": 8,
+            "x": 173.48294067382812,
+            "y": 157.989990234375,
+            "width": 306.0896911621094,
+            "height": 8.9464111328125
+          },
+          {
+            "pageNumber": 8,
+            "x": 173.5419464111328,
+            "y": 169.83544921875,
+            "width": 259.0452880859375,
+            "height": 9.05596923828125
+          },
+          {
+            "pageNumber": 8,
+            "x": 115.679931640625,
+            "y": 181.9000244140625,
+            "width": 32.00984191894531,
+            "height": 8.8468017578125
+          },
+          {
+            "pageNumber": 8,
+            "x": 173.50286865234375,
+            "y": 181.79046630859375,
+            "width": 306.53076171875,
+            "height": 9.05596923828125
+          },
+          {
+            "pageNumber": 8,
+            "x": 173.5419464111328,
+            "y": 193.6358642578125,
+            "width": 34.75529479980469,
+            "height": 9.16558837890625
+          },
+          {
+            "pageNumber": 8,
+            "x": 115.67994689941406,
+            "y": 205.59185791015625,
+            "width": 49.06581115722656,
+            "height": 9.17559814453125
+          }
+        ],
+        "metadata": {
+          "chunkSize": 1200,
+          "overlap": 200
+        },
+        "retrievalMethod": "semantic"
+      },
+      {
+        "chunkId": "chunk_doc_1ef528a0-d2f1-4e80-b42d-4851d8b2c60b_35",
+        "documentId": "doc_1ef528a0-d2f1-4e80-b42d-4851d8b2c60b",
+        "text": "a how-come–question, because\nplanets are not round for any reason. The latter asks for an explanation that gives\nthe reason what the designer made ball bearings spherical for : a reason because people\ndesign them that way.\nGiven a why–question, Overton [138] defines an explanation as a pair consisting of:\n(1) the explanans: which is the answer to the question; and (2) and the explanandum;\nwhich is the presupposition.\n2.1.4. Explanation as Abductive Reasoning\nAs a cognitive process, explanation is closely related to abductive reasoning. Peirce\n[142] was the first author to consider abduction as a distinct form of reasoning, separate\nfrom induction and deduction, but which, like induction, went from effect to cause. His\nwork focused on the difference between accepting a hypothesis via scientific experiments\n(induction), and deriving a hypothesis to explain observed phenomenon (abduction). He\ndefines the form of inference used in abduction as follows:\nThe surprising fact, C, is observed;\nBut if A were true, C would be a matter of course,\nHence, there is reason to suspect that A is true.\nClearly, this is an inference to explain the fact C from the hypothesis A, which is",
+        "score": 0.18462163,
+        "pageNumbers": [
+          13
+        ],
+        "sourceBlocks": [
+          "page_13_block_11",
+          "page_13_block_12",
+          "page_13_block_13",
+          "page_13_block_14",
+          "page_13_block_15",
+          "page_13_block_16",
+          "page_13_block_17",
+          "page_13_block_18",
+          "page_13_block_19",
+          "page_13_block_20",
+          "page_13_block_21",
+          "page_13_block_22",
+          "page_13_block_23",
+          "page_13_block_24",
+          "page_13_block_25"
+        ],
+        "boundingBoxes": [
+          {
+            "pageNumber": 13,
+            "x": 106.35504150390624,
+            "y": 239.68505859375,
+            "width": 96.26858520507812,
+            "height": 8.9564208984375
+          },
+          {
+            "pageNumber": 13,
+            "x": 121.29900360107422,
+            "y": 251.08209228515625,
+            "width": 367.53125,
+            "height": 9.95263671875
+          },
+          {
+            "pageNumber": 13,
+            "x": 106.35501098632812,
+            "y": 263.037109375,
+            "width": 382.5576477050781,
+            "height": 9.95263671875
+          },
+          {
+            "pageNumber": 13,
+            "x": 106.35501098632812,
+            "y": 275.54998779296875,
+            "width": 121.82267761230467,
+            "height": 8.8468017578125
+          },
+          {
+            "pageNumber": 13,
+            "x": 106.35501098632812,
+            "y": 298.591796875,
+            "width": 187.1175537109375,
+            "height": 9.16558837890625
+          },
+          {
+            "pageNumber": 13,
+            "x": 121.29901123046876,
+            "y": 311.54278564453125,
+            "width": 367.5807189941406,
+            "height": 9.17559814453125
+          },
+          {
+            "pageNumber": 13,
+            "x": 106.35501098632812,
+            "y": 323.16009521484375,
+            "width": 382.22503662109375,
+            "height": 9.952606201171877
+          },
+          {
+            "pageNumber": 13,
+            "x": 106.35501098632812,
+            "y": 335.5633850097656,
+            "width": 382.17529296875,
+            "height": 8.95635986328125
+          },
+          {
+            "pageNumber": 13,
+            "x": 106.35501098632812,
+            "y": 347.51837158203125,
+            "width": 382.1851806640625,
+            "height": 9.065948486328123
+          },
+          {
+            "pageNumber": 13,
+            "x": 106.35501098632812,
+            "y": 359.0250244140625,
+            "width": 382.3076477050781,
+            "height": 9.95263671875
+          },
+          {
+            "pageNumber": 13,
+            "x": 106.35501098632812,
+            "y": 371.4283447265625,
+            "width": 251.8744201660156,
+            "height": 8.95635986328125
+          },
+          {
+            "pageNumber": 13,
+            "x": 131.2620086669922,
+            "y": 392.2633361816406,
+            "width": 153.3607940673828,
+            "height": 9.065948486328123
+          },
+          {
+            "pageNumber": 13,
+            "x": 131.26202392578125,
+            "y": 404.1087341308594,
+            "width": 222.51141357421875,
+            "height": 9.065948486328123
+          },
+          {
+            "pageNumber": 13,
+            "x": 131.2620391845703,
+            "y": 416.0647277832031,
+            "width": 209.2495880126953,
+            "height": 9.065948486328123
+          },
+          {
+            "pageNumber": 13,
+            "x": 121.29904174804688,
+            "y": 436.8987121582031,
+            "width": 367.57232666015625,
+            "height": 9.16558837890625
+          }
+        ],
+        "metadata": {
+          "chunkSize": 1200,
+          "overlap": 200
+        },
+        "retrievalMethod": "semantic"
+      },
+      {
+        "chunkId": "chunk_doc_1ef528a0-d2f1-4e80-b42d-4851d8b2c60b_84",
+        "documentId": "doc_1ef528a0-d2f1-4e80-b42d-4851d8b2c60b",
+        "text": "he groups’ behaviour.\nO’Laughlin and Malle [137] further investigated people’s perception of group vs. indi-\nvidual behaviour, focusing on intentionality of explanation. They investigated the relative\nagency of groups that consist of ‘unrelated’ individuals acting independently (aggregate\ngroups) compared to groups acting together (jointly acting groups). In their study, par-\nticipants were more likely to offer CHR explanations than intention explanations for\naggregate groups, and more likely to offer intention explanations than CHR explanations\nfor jointly acting groups. For instance, to explain why all people in a department store\ncame to that particular store, participants were more likely offer a CHR explanation,\nsuch as that there was a sale on at the store that day. However, to answer the same\nquestion for why a group of friends came to the same store place, participants were more\nlikely to offer an explanation that the group wanted to spend the day together shopping\n– a desire. This may demonstrate that people cannot attribute intentional behaviour to\nthe individuals in an aggregate group, so resort to more causal history explanations.",
+        "score": 0.16671732,
+        "pageNumbers": [
+          28
+        ],
+        "sourceBlocks": [
+          "page_28_block_16",
+          "page_28_block_17",
+          "page_28_block_18",
+          "page_28_block_19",
+          "page_28_block_20",
+          "page_28_block_21",
+          "page_28_block_22",
+          "page_28_block_23",
+          "page_28_block_24",
+          "page_28_block_25",
+          "page_28_block_26"
+        ],
+        "boundingBoxes": [
+          {
+            "pageNumber": 28,
+            "x": 106.35499572753906,
+            "y": 322.813232421875,
+            "width": 382.6361083984375,
+            "height": 9.95263671875
+          },
+          {
+            "pageNumber": 28,
+            "x": 106.35501098632812,
+            "y": 334.7682189941406,
+            "width": 382.4529724121094,
+            "height": 9.95263671875
+          },
+          {
+            "pageNumber": 28,
+            "x": 106.35501098632812,
+            "y": 347.17254638671875,
+            "width": 382.20501708984375,
+            "height": 9.055999755859377
+          },
+          {
+            "pageNumber": 28,
+            "x": 106.35501098632812,
+            "y": 359.1275329589844,
+            "width": 382.22503662109375,
+            "height": 9.065948486328123
+          },
+          {
+            "pageNumber": 28,
+            "x": 106.35501098632812,
+            "y": 371.08251953125,
+            "width": 382.2395629882813,
+            "height": 9.065948486328123
+          },
+          {
+            "pageNumber": 28,
+            "x": 106.35501098632812,
+            "y": 383.0375061035156,
+            "width": 382.2151184082031,
+            "height": 9.055999755859377
+          },
+          {
+            "pageNumber": 28,
+            "x": 106.35501098632812,
+            "y": 395.1020812988281,
+            "width": 382.2649536132813,
+            "height": 8.9464111328125
+          },
+          {
+            "pageNumber": 28,
+            "x": 106.35501098632812,
+            "y": 406.9474792480469,
+            "width": 382.2250671386719,
+            "height": 9.065948486328123
+          },
+          {
+            "pageNumber": 28,
+            "x": 106.35501098632812,
+            "y": 418.9034729003906,
+            "width": 382.2050476074219,
+            "height": 9.065948486328123
+          },
+          {
+            "pageNumber": 28,
+            "x": 106.35501098632812,
+            "y": 430.9680480957031,
+            "width": 382.18511962890625,
+            "height": 8.9464111328125
+          },
+          {
+            "pageNumber": 28,
+            "x": 106.35501098632812,
+            "y": 442.9230346679687,
+            "width": 367.3907470703125,
+            "height": 8.95635986328125
+          }
+        ],
+        "metadata": {
+          "chunkSize": 1200,
+          "overlap": 200
+        },
+        "retrievalMethod": "semantic"
+      },
+      {
+        "chunkId": "chunk_doc_1ef528a0-d2f1-4e80-b42d-4851d8b2c60b_124",
+        "documentId": "doc_1ef528a0-d2f1-4e80-b42d-4851d8b2c60b",
+        "text": "t involving ‘Mr. Jones’ from\nKahneman and Tversky [83]. For a simple story of a few paragraphs, the causal chain\nconsists of over 20 events and 30 causes, all relevant to the accident. However, only a\nsmall amount of these are selected as explanations [172].\nIn this section, we overview key work that investigates the criteria people use for ex-\nplanation selection. Perhaps unsurprisingly, the criteria for selection look similar to that\nof mutability, with temporality (proximal events preferred over distal events), abnormal-\nity, and intention being important, but also the features that are different between fact\nand foil.\n4.4.1. Facts and Foils\nAs noted in Section 2, why–questions are contrastive between a fact and a foil. Re-\nsearch shows that the two contrasts are the primary way that people select explanations.\nIn particular, to select an explanation from a set of causes, people look at the difference\nbetween the cases of the fact and foil.\nMackie [110] is one of the earliest to argue for explanation selection based on con-\ntrastive criteria, however, the first crisp definition of contrastive explanation seems to\ncome from Hesslow [69]:",
+        "score": 0.16455376,
+        "pageNumbers": [
+          39
+        ],
+        "sourceBlocks": [
+          "page_39_block_29",
+          "page_39_block_30",
+          "page_39_block_31",
+          "page_39_block_32",
+          "page_39_block_33",
+          "page_39_block_34",
+          "page_39_block_35",
+          "page_39_block_36",
+          "page_39_block_37",
+          "page_39_block_38",
+          "page_39_block_39",
+          "page_39_block_40",
+          "page_39_block_41",
+          "page_39_block_42"
+        ],
+        "boundingBoxes": [
+          {
+            "pageNumber": 39,
+            "x": 106.35499572753906,
+            "y": 506.1260681152344,
+            "width": 246.10606384277344,
+            "height": 9.952667236328123
+          },
+          {
+            "pageNumber": 39,
+            "x": 121.29899597167967,
+            "y": 518.5294189453125,
+            "width": 367.2413330078125,
+            "height": 9.06591796875
+          },
+          {
+            "pageNumber": 39,
+            "x": 106.35499572753906,
+            "y": 530.484375,
+            "width": 382.1353759765625,
+            "height": 9.06591796875
+          },
+          {
+            "pageNumber": 39,
+            "x": 106.35499572753906,
+            "y": 541.9910278320312,
+            "width": 382.12548828125,
+            "height": 9.95263671875
+          },
+          {
+            "pageNumber": 39,
+            "x": 106.35499572753906,
+            "y": 554.3953857421875,
+            "width": 382.1553955078125,
+            "height": 9.06591796875
+          },
+          {
+            "pageNumber": 39,
+            "x": 106.35499572753906,
+            "y": 566.350341796875,
+            "width": 35.65614318847656,
+            "height": 8.95635986328125
+          },
+          {
+            "pageNumber": 39,
+            "x": 106.35499572753906,
+            "y": 590.3699340820312,
+            "width": 95.78044128417967,
+            "height": 8.84674072265625
+          },
+          {
+            "pageNumber": 39,
+            "x": 121.29899597167967,
+            "y": 603.1027221679688,
+            "width": 367.29107666015625,
+            "height": 9.16558837890625
+          },
+          {
+            "pageNumber": 39,
+            "x": 106.35499572753906,
+            "y": 615.2769165039062,
+            "width": 382.5,
+            "height": 8.9464111328125
+          },
+          {
+            "pageNumber": 39,
+            "x": 106.35498046875,
+            "y": 627.122314453125,
+            "width": 382.62744140625,
+            "height": 9.0560302734375
+          },
+          {
+            "pageNumber": 39,
+            "x": 106.35498046875,
+            "y": 639.0773315429688,
+            "width": 164.343017578125,
+            "height": 8.95635986328125
+          },
+          {
+            "pageNumber": 39,
+            "x": 121.29898071289062,
+            "y": 650.583984375,
+            "width": 367.301025390625,
+            "height": 9.95263671875
+          },
+          {
+            "pageNumber": 39,
+            "x": 106.35498046875,
+            "y": 662.9873046875,
+            "width": 382.1452941894531,
+            "height": 8.9564208984375
+          },
+          {
+            "pageNumber": 39,
+            "x": 106.35498046875,
+            "y": 674.4949951171875,
+            "width": 104.946044921875,
+            "height": 9.95263671875
+          }
+        ],
+        "metadata": {
+          "chunkSize": 1200,
+          "overlap": 200
+        },
+        "retrievalMethod": "semantic"
+      },
+      {
+        "chunkId": "chunk_doc_1ef528a0-d2f1-4e80-b42d-4851d8b2c60b_88",
+        "documentId": "doc_1ef528a0-d2f1-4e80-b42d-4851d8b2c60b",
+        "text": "ofit as I can. Let’s start the new program.” They started the new\nprogram. Sure enough, the environment was harmed.\nKnobe then produce a second vignette, which is exactly the same, but the side-effect\nof the program was in fact that the environment was helped. When participants were\nasked if the chairman had intentionally harmed the environment (first vignette), 82%\nof respondents replied yes. However, in the second vignette, only 23% thought that the\nchairman intentionally helped the environment.\nUttich and Lombrozo [174] hypothesis that the two existing camps aiming to explain\nthis effect: the Intuitive Moralist and Biased Scientist, do not account for this. Uttich\nand Lombrozo hypothesise that it is the fact the norms are violated that account for this;\nthat is, rather than moralist judgements influencing intentionality attribution, it is the\nmore general relationship of conforming (or not) to norms (moral or not). In particular,\nbehaviour that conforms to norms is less likely to change a person’s Theory of Mind\n(intention) of another person compared to behaviour that violates norms.\nSamland and Waldmann [161] further investigate social attribution in the context of",
+        "score": 0.15949626,
+        "pageNumbers": [
+          29
+        ],
+        "sourceBlocks": [
+          "page_29_block_16",
+          "page_29_block_17",
+          "page_29_block_18",
+          "page_29_block_19",
+          "page_29_block_20",
+          "page_29_block_21",
+          "page_29_block_22",
+          "page_29_block_23",
+          "page_29_block_24",
+          "page_29_block_25",
+          "page_29_block_26",
+          "page_29_block_27"
+        ],
+        "boundingBoxes": [
+          {
+            "pageNumber": 29,
+            "x": 106.35501098632812,
+            "y": 343.1865539550781,
+            "width": 382.4461059570313,
+            "height": 9.065948486328123
+          },
+          {
+            "pageNumber": 29,
+            "x": 106.35501098632812,
+            "y": 354.6942138671875,
+            "width": 382.3595886230469,
+            "height": 9.95263671875
+          },
+          {
+            "pageNumber": 29,
+            "x": 106.35501098632812,
+            "y": 366.6492004394531,
+            "width": 382.1851501464844,
+            "height": 9.5142822265625
+          },
+          {
+            "pageNumber": 29,
+            "x": 106.35501098632812,
+            "y": 379.162109375,
+            "width": 206.82357788085935,
+            "height": 8.9464111328125
+          },
+          {
+            "pageNumber": 29,
+            "x": 121.29901123046876,
+            "y": 390.5591735839844,
+            "width": 367.2911682128906,
+            "height": 9.95263671875
+          },
+          {
+            "pageNumber": 29,
+            "x": 106.35501098632812,
+            "y": 402.9624938964844,
+            "width": 382.4212951660156,
+            "height": 8.95635986328125
+          },
+          {
+            "pageNumber": 29,
+            "x": 106.35501098632812,
+            "y": 414.9184875488281,
+            "width": 382.4147033691406,
+            "height": 9.055999755859377
+          },
+          {
+            "pageNumber": 29,
+            "x": 106.3550262451172,
+            "y": 426.87347412109375,
+            "width": 382.1153564453125,
+            "height": 9.065948486328123
+          },
+          {
+            "pageNumber": 29,
+            "x": 106.3550262451172,
+            "y": 438.380126953125,
+            "width": 382.20501708984375,
+            "height": 9.95263671875
+          },
+          {
+            "pageNumber": 29,
+            "x": 106.3550262451172,
+            "y": 450.783447265625,
+            "width": 382.2350463867187,
+            "height": 9.065948486328123
+          },
+          {
+            "pageNumber": 29,
+            "x": 106.3550262451172,
+            "y": 462.29010009765625,
+            "width": 320.45697021484375,
+            "height": 9.95263671875
+          },
+          {
+            "pageNumber": 29,
+            "x": 121.2990264892578,
+            "y": 474.2450866699219,
+            "width": 367.7693481445313,
+            "height": 9.95263671875
+          }
+        ],
+        "metadata": {
+          "chunkSize": 1200,
+          "overlap": 200
+        },
+        "retrievalMethod": "semantic"
+      }
+    ],
+    "hybrid": [
+      {
+        "chunkId": "chunk_doc_1ef528a0-d2f1-4e80-b42d-4851d8b2c60b_12",
+        "documentId": "doc_1ef528a0-d2f1-4e80-b42d-4851d8b2c60b",
+        "text": " local) explanations as a tool and\nprocess for an agent, who we call the explainer, to explain decisions made by itself\nor another agent to a person, who we call the explainee. ‘Everyday’ explanations\nare the explanations of why particular facts (events, properties, decisions, etc.)\noccurred, rather than explanations of more general relationships, such as those\nseen in scientific explanation. We justify this focus based on the observation from\nAI literature that trust is lost when users cannot understand traces of observed\nbehaviour or decisions [166, 129], rather than trying to understand and construct\ngeneralised theories. Despite this, everyday explanations also sometimes refer to\ngeneralised theories, as we will see later in Section 2, so scientific explanation is\nrelevant, and some work from this area is surveyed in the paper.\n• Relationship to Explainable AI: To draw important points from relevant articles to\nsome of the different sub-fields of explainable AI.\nThe following topics are considered out of scope of this article:\n• Causality:\nWhile causality is important in explanation, this paper is not a survey",
+        "score": 2.0163934426229506,
+        "pageNumbers": [
+          5,
+          6
+        ],
+        "sourceBlocks": [
+          "page_5_block_24",
+          "page_5_block_25",
+          "page_5_block_26",
+          "page_5_block_27",
+          "page_5_block_28",
+          "page_5_block_29",
+          "page_5_block_30",
+          "page_5_block_31",
+          "page_6_block_1",
+          "page_6_block_2",
+          "page_6_block_3",
+          "page_6_block_4",
+          "page_6_block_5"
+        ],
+        "boundingBoxes": [
+          {
+            "pageNumber": 5,
+            "x": 131.261962890625,
+            "y": 601.8610229492188,
+            "width": 357.268798828125,
+            "height": 9.95263671875
+          },
+          {
+            "pageNumber": 5,
+            "x": 131.261962890625,
+            "y": 614.2653198242188,
+            "width": 357.3284606933594,
+            "height": 9.06597900390625
+          },
+          {
+            "pageNumber": 5,
+            "x": 131.261962890625,
+            "y": 626.2203369140625,
+            "width": 357.2886657714844,
+            "height": 9.0560302734375
+          },
+          {
+            "pageNumber": 5,
+            "x": 131.261962890625,
+            "y": 638.0657348632812,
+            "width": 357.3085632324219,
+            "height": 9.06597900390625
+          },
+          {
+            "pageNumber": 5,
+            "x": 131.261962890625,
+            "y": 649.6820068359375,
+            "width": 357.3184814453125,
+            "height": 9.95263671875
+          },
+          {
+            "pageNumber": 5,
+            "x": 131.261962890625,
+            "y": 662.0853271484375,
+            "width": 357.28875732421875,
+            "height": 9.06597900390625
+          },
+          {
+            "pageNumber": 5,
+            "x": 131.261962890625,
+            "y": 674.0403442382812,
+            "width": 357.2987365722656,
+            "height": 9.06597900390625
+          },
+          {
+            "pageNumber": 5,
+            "x": 131.261962890625,
+            "y": 685.996337890625,
+            "width": 280.7361145019531,
+            "height": 9.0560302734375
+          },
+          {
+            "pageNumber": 6,
+            "x": 121.29900360107422,
+            "y": 143.486083984375,
+            "width": 367.40240478515625,
+            "height": 9.4046630859375
+          },
+          {
+            "pageNumber": 6,
+            "x": 131.26202392578125,
+            "y": 155.77978515625,
+            "width": 213.906982421875,
+            "height": 9.06597900390625
+          },
+          {
+            "pageNumber": 6,
+            "x": 106.35502624511719,
+            "y": 177.80743408203125,
+            "width": 272.91241455078125,
+            "height": 9.06597900390625
+          },
+          {
+            "pageNumber": 6,
+            "x": 121.29899597167969,
+            "y": 199.276123046875,
+            "width": 54.08464050292969,
+            "height": 9.5042724609375
+          },
+          {
+            "pageNumber": 6,
+            "x": 180.04612731933594,
+            "y": 199.833984375,
+            "width": 308.53167724609375,
+            "height": 8.9464111328125
+          }
+        ],
+        "metadata": {
+          "chunkSize": 1200,
+          "overlap": 200
+        },
+        "retrievalMethod": "keyword",
+        "rrfScore": 0.01639344262295082,
+        "rerankScore": 2.0163934426229506
+      },
+      {
+        "chunkId": "chunk_doc_1ef528a0-d2f1-4e80-b42d-4851d8b2c60b_40",
+        "documentId": "doc_1ef528a0-d2f1-4e80-b42d-4851d8b2c60b",
+        "text": "between these terms as\none reads this article, because some related research discussed is relevant to explanation\nonly, in particular, Section 5, which discusses how people present explanations to one\nanother; while other sections, in particular Sections 3 and 4 discuss how people generate\nand evaluate explanations, and explain behaviour of others, so are broader and can be\nused to create more explainable agents.\n2.2. Why People Ask for Explanations\nThere are many reasons that people may ask for explanations.\nCuriosity is one\nprimary criterion that humans use, but other pragmatic reasons include examination —\nfor example, a teacher asking her students for an explanation on an exam for the purposes\nof testing the students’ knowledge on a particular topic; and scientific explanation —\nasking why we observe a particular environmental phenomenon.\nIn this paper, we are interested in explanation in AI, and thus our focus is on how\nintelligent agents can explain their decisions. As such, this section is primarily concerned\nwith why people ask for ‘everyday’ explanations of why specific events occur, rather than",
+        "score": 2.0161290322580645,
+        "pageNumbers": [
+          14
+        ],
+        "sourceBlocks": [
+          "page_14_block_32",
+          "page_14_block_33",
+          "page_14_block_34",
+          "page_14_block_35",
+          "page_14_block_36",
+          "page_14_block_37",
+          "page_14_block_38",
+          "page_14_block_39",
+          "page_14_block_40",
+          "page_14_block_41",
+          "page_14_block_42",
+          "page_14_block_43",
+          "page_14_block_44"
+        ],
+        "boundingBoxes": [
+          {
+            "pageNumber": 14,
+            "x": 106.35499572753906,
+            "y": 526.167236328125,
+            "width": 382.19512939453125,
+            "height": 9.06591796875
+          },
+          {
+            "pageNumber": 14,
+            "x": 106.35499572753906,
+            "y": 538.1221923828125,
+            "width": 382.2349853515625,
+            "height": 8.95635986328125
+          },
+          {
+            "pageNumber": 14,
+            "x": 106.35499572753906,
+            "y": 550.186767578125,
+            "width": 171.5858612060547,
+            "height": 8.95635986328125
+          },
+          {
+            "pageNumber": 14,
+            "x": 106.35499572753906,
+            "y": 572.549560546875,
+            "width": 168.00926208496094,
+            "height": 9.1656494140625
+          },
+          {
+            "pageNumber": 14,
+            "x": 121.29899597167969,
+            "y": 586.275146484375,
+            "width": 286.5740966796875,
+            "height": 9.0560302734375
+          },
+          {
+            "pageNumber": 14,
+            "x": 417.20806884765625,
+            "y": 586.275146484375,
+            "width": 71.41192626953125,
+            "height": 9.0560302734375
+          },
+          {
+            "pageNumber": 14,
+            "x": 106.35499572753906,
+            "y": 598.3397216796875,
+            "width": 382.20513916015625,
+            "height": 8.9564208984375
+          },
+          {
+            "pageNumber": 14,
+            "x": 106.35499572753906,
+            "y": 610.1851806640625,
+            "width": 382.215087890625,
+            "height": 9.06591796875
+          },
+          {
+            "pageNumber": 14,
+            "x": 106.35499572753906,
+            "y": 622.14013671875,
+            "width": 382.195068359375,
+            "height": 9.06597900390625
+          },
+          {
+            "pageNumber": 14,
+            "x": 106.35499572753906,
+            "y": 634.2057495117188,
+            "width": 278.6439208984375,
+            "height": 8.95635986328125
+          },
+          {
+            "pageNumber": 14,
+            "x": 121.29899597167969,
+            "y": 645.9415893554688,
+            "width": 367.291015625,
+            "height": 9.06597900390625
+          },
+          {
+            "pageNumber": 14,
+            "x": 106.35499572753906,
+            "y": 657.8966064453125,
+            "width": 382.13555908203125,
+            "height": 9.175537109375
+          },
+          {
+            "pageNumber": 14,
+            "x": 106.35499572753906,
+            "y": 669.961181640625,
+            "width": 382.4432373046875,
+            "height": 9.05596923828125
+          }
+        ],
+        "metadata": {
+          "chunkSize": 1200,
+          "overlap": 200
+        },
+        "retrievalMethod": "keyword",
+        "rrfScore": 0.016129032258064516,
+        "rerankScore": 2.0161290322580645
+      },
+      {
+        "chunkId": "chunk_doc_1ef528a0-d2f1-4e80-b42d-4851d8b2c60b_41",
+        "documentId": "doc_1ef528a0-d2f1-4e80-b42d-4851d8b2c60b",
+        "text": "r focus is on how\nintelligent agents can explain their decisions. As such, this section is primarily concerned\nwith why people ask for ‘everyday’ explanations of why specific events occur, rather than\nexplanations for general scientific phenomena, although this work is still relevant in many\ncases.\nIt is clear that the primary function of explanation is to facilitate learning [104, 189].\nVia learning, we obtain better models of how particular events or properties come about,\nand we are able to use these models to our advantage. Heider [66] states that people look\nfor explanations to improve their understanding of someone or something so that they\ncan derive stable model that can be used for prediction and control. This hypothesis\nis backed up by research suggesting that people tend to ask questions about events or\nobservations that they consider abnormal or unexpected from their own point of view\n[77, 73, 69].\nLombrozo [104] argues that explanations have a role in inference learning precisely\nbecause they are explanations, not necessarily just due to the causal information they\nreveal.\nFirst, explanations provide somewhat of a ‘filter’ on the causal beliefs of an",
+        "score": 2.015873015873016,
+        "pageNumbers": [
+          14,
+          15
+        ],
+        "sourceBlocks": [
+          "page_14_block_45",
+          "page_14_block_46",
+          "page_15_block_1",
+          "page_15_block_2",
+          "page_15_block_3",
+          "page_15_block_4",
+          "page_15_block_5",
+          "page_15_block_6",
+          "page_15_block_7",
+          "page_15_block_8",
+          "page_15_block_9",
+          "page_15_block_10",
+          "page_15_block_11",
+          "page_15_block_12"
+        ],
+        "boundingBoxes": [
+          {
+            "pageNumber": 14,
+            "x": 106.35498046875,
+            "y": 681.9161376953125,
+            "width": 382.16522216796875,
+            "height": 9.06597900390625
+          },
+          {
+            "pageNumber": 14,
+            "x": 106.35498046875,
+            "y": 693.9807739257812,
+            "width": 24.438262939453125,
+            "height": 8.84674072265625
+          },
+          {
+            "pageNumber": 15,
+            "x": 121.29900360107422,
+            "y": 143.486083984375,
+            "width": 367.5851745605469,
+            "height": 9.95263671875
+          },
+          {
+            "pageNumber": 15,
+            "x": 106.35501098632812,
+            "y": 155.889404296875,
+            "width": 382.205078125,
+            "height": 9.06597900390625
+          },
+          {
+            "pageNumber": 15,
+            "x": 106.35501098632812,
+            "y": 167.3961181640625,
+            "width": 382.23492431640625,
+            "height": 9.95263671875
+          },
+          {
+            "pageNumber": 15,
+            "x": 106.35501098632812,
+            "y": 179.7994384765625,
+            "width": 382.215087890625,
+            "height": 9.06597900390625
+          },
+          {
+            "pageNumber": 15,
+            "x": 106.35501098632812,
+            "y": 191.75445556640625,
+            "width": 382.20501708984375,
+            "height": 9.05596923828125
+          },
+          {
+            "pageNumber": 15,
+            "x": 106.35501098632812,
+            "y": 203.81903076171875,
+            "width": 382.21502685546875,
+            "height": 8.9564208984375
+          },
+          {
+            "pageNumber": 15,
+            "x": 106.35501098632812,
+            "y": 215.66546630859375,
+            "width": 382.215087890625,
+            "height": 9.05596923828125
+          },
+          {
+            "pageNumber": 15,
+            "x": 106.35501098632812,
+            "y": 227.17218017578125,
+            "width": 50.3310546875,
+            "height": 9.95263671875
+          },
+          {
+            "pageNumber": 15,
+            "x": 121.29901123046875,
+            "y": 239.127197265625,
+            "width": 367.29119873046875,
+            "height": 9.95263671875
+          },
+          {
+            "pageNumber": 15,
+            "x": 106.35501098632812,
+            "y": 251.530517578125,
+            "width": 382.2167663574219,
+            "height": 9.05596923828125
+          },
+          {
+            "pageNumber": 15,
+            "x": 106.35501098632812,
+            "y": 263.5950927734375,
+            "width": 28.214080810546875,
+            "height": 8.8468017578125
+          },
+          {
+            "pageNumber": 15,
+            "x": 143.05722045898438,
+            "y": 263.48553466796875,
+            "width": 345.50286865234375,
+            "height": 8.95635986328125
+          }
+        ],
+        "metadata": {
+          "chunkSize": 1200,
+          "overlap": 200
+        },
+        "retrievalMethod": "keyword",
+        "rrfScore": 0.015873015873015872,
+        "rerankScore": 2.015873015873016
+      },
+      {
+        "chunkId": "chunk_doc_1ef528a0-d2f1-4e80-b42d-4851d8b2c60b_45",
+        "documentId": "doc_1ef528a0-d2f1-4e80-b42d-4851d8b2c60b",
+        "text": "rast case. — Hilton [72, p. 67]\nI will dedicate a subsection to discuss one of the most important findings in the\nphilosophical and cognitive science literature from the perspective of explainable AI:\ncontrastive explanation. Research shows that people do not explain the causes for an\nevent per se, but explain the cause of an event relative to some other event that did not\noccur; that is, an explanation is always of the form “Why P rather than Q?”, in which\nP is the target event and Q is a counterfactual contrast case that did not occur, even if\nthe Q is implicit in the question. This is called contrastive explanation.\nSome authors refer to Q as the counterfactual case [108, 69, 77]. However, it is impor-\ntant to note that this is not the same counterfactual that one refers to when determining\ncausality (see Section 2.1.1).\nFor causality, the counterfactuals are hypothetical ‘non-\ncauses’ in which the event-to-be-explained does not occur — that is a counterfactual\nto cause C —, whereas in contrastive explanation, the counterfactuals are hypothetical\noutcomes — that is, a counterfactual to event E [127].",
+        "score": 2.015625,
+        "pageNumbers": [
+          16
+        ],
+        "sourceBlocks": [
+          "page_16_block_7",
+          "page_16_block_8",
+          "page_16_block_9",
+          "page_16_block_10",
+          "page_16_block_11",
+          "page_16_block_12",
+          "page_16_block_13",
+          "page_16_block_14",
+          "page_16_block_15",
+          "page_16_block_16",
+          "page_16_block_17",
+          "page_16_block_18"
+        ],
+        "boundingBoxes": [
+          {
+            "pageNumber": 16,
+            "x": 106.35501098632812,
+            "y": 227.62042236328125,
+            "width": 382.3360900878906,
+            "height": 8.95635986328125
+          },
+          {
+            "pageNumber": 16,
+            "x": 106.35501861572266,
+            "y": 239.575439453125,
+            "width": 382.5075988769531,
+            "height": 8.95635986328125
+          },
+          {
+            "pageNumber": 16,
+            "x": 106.35501098632812,
+            "y": 251.42083740234375,
+            "width": 382.5143127441406,
+            "height": 9.16558837890625
+          },
+          {
+            "pageNumber": 16,
+            "x": 106.35501098632812,
+            "y": 263.4854736328125,
+            "width": 382.8299865722656,
+            "height": 9.06597900390625
+          },
+          {
+            "pageNumber": 16,
+            "x": 106.35502624511719,
+            "y": 275.44049072265625,
+            "width": 311.3536376953125,
+            "height": 8.95635986328125
+          },
+          {
+            "pageNumber": 16,
+            "x": 121.29904174804688,
+            "y": 286.94818115234375,
+            "width": 367.4933776855469,
+            "height": 9.95263671875
+          },
+          {
+            "pageNumber": 16,
+            "x": 106.35505676269531,
+            "y": 299.35150146484375,
+            "width": 382.185302734375,
+            "height": 9.06597900390625
+          },
+          {
+            "pageNumber": 16,
+            "x": 106.35505676269531,
+            "y": 310.85821533203125,
+            "width": 126.02688598632812,
+            "height": 9.95263671875
+          },
+          {
+            "pageNumber": 16,
+            "x": 239.44541931152344,
+            "y": 311.3065185546875,
+            "width": 249.0749053955078,
+            "height": 9.05596923828125
+          },
+          {
+            "pageNumber": 16,
+            "x": 106.35505676269531,
+            "y": 323.261474609375,
+            "width": 382.21502685546875,
+            "height": 8.956390380859375
+          },
+          {
+            "pageNumber": 16,
+            "x": 106.35505676269531,
+            "y": 335.21649169921875,
+            "width": 382.2222900390625,
+            "height": 9.055999755859375
+          },
+          {
+            "pageNumber": 16,
+            "x": 106.35506439208984,
+            "y": 346.7241516113281,
+            "width": 238.01480102539062,
+            "height": 9.95263671875
+          }
+        ],
+        "metadata": {
+          "chunkSize": 1200,
+          "overlap": 200
+        },
+        "retrievalMethod": "keyword",
+        "rrfScore": 0.015625,
+        "rerankScore": 2.015625
+      },
+      {
+        "chunkId": "chunk_doc_1ef528a0-d2f1-4e80-b42d-4851d8b2c60b_46",
+        "documentId": "doc_1ef528a0-d2f1-4e80-b42d-4851d8b2c60b",
+        "text": "-to-be-explained does not occur — that is a counterfactual\nto cause C —, whereas in contrastive explanation, the counterfactuals are hypothetical\noutcomes — that is, a counterfactual to event E [127].\nLipton [102] refers to the two cases, P and Q, as the fact and the foil respectively;\nthe fact being the event that did occur, and the foil being the event that did not. To\navoid confusion, throughout the remainder of this paper, we will adopt this terminology\nand use counterfactual to refer to the hypothetical case in which the cause C did not\noccur, and foil to refer to the hypothesised case Q that was expected rather than P.\nMost authors in this area argue that all why–questions ask for contrastive explana-\ntions, even if the foils are not made explicit [102, 77, 69, 72, 110, 108], and that people\nare good at inferring the foil; e.g. from language and tone. For example, given the ques-\ntion, “Why did Elizabeth open the door? ”, there are many, possibly an infinite number,\nof foils; e.g. “Why did Elizabeth open the door, rather than leave it closed?”, “Why did\nElizabeth open the door rather than the window?”, or “Why did Elizabeth open the door",
+        "score": 2.0153846153846153,
+        "pageNumbers": [
+          16
+        ],
+        "sourceBlocks": [
+          "page_16_block_19",
+          "page_16_block_20",
+          "page_16_block_21",
+          "page_16_block_22",
+          "page_16_block_23",
+          "page_16_block_24",
+          "page_16_block_25",
+          "page_16_block_26",
+          "page_16_block_27",
+          "page_16_block_28",
+          "page_16_block_29"
+        ],
+        "boundingBoxes": [
+          {
+            "pageNumber": 16,
+            "x": 121.29905700683594,
+            "y": 358.67913818359375,
+            "width": 367.5394287109375,
+            "height": 9.95263671875
+          },
+          {
+            "pageNumber": 16,
+            "x": 106.35504150390625,
+            "y": 371.08245849609375,
+            "width": 382.2219543457031,
+            "height": 9.065948486328125
+          },
+          {
+            "pageNumber": 16,
+            "x": 106.35504150390625,
+            "y": 383.0374450683594,
+            "width": 382.18511962890625,
+            "height": 9.065948486328125
+          },
+          {
+            "pageNumber": 16,
+            "x": 106.35504150390625,
+            "y": 394.992431640625,
+            "width": 382.5301208496094,
+            "height": 9.055999755859375
+          },
+          {
+            "pageNumber": 16,
+            "x": 106.35501098632812,
+            "y": 406.9474182128906,
+            "width": 369.66162109375,
+            "height": 9.055999755859375
+          },
+          {
+            "pageNumber": 16,
+            "x": 121.29898071289062,
+            "y": 418.9034118652344,
+            "width": 367.4352722167969,
+            "height": 9.065948486328125
+          },
+          {
+            "pageNumber": 16,
+            "x": 106.35498046875,
+            "y": 430.4100646972656,
+            "width": 382.2249755859375,
+            "height": 9.95263671875
+          },
+          {
+            "pageNumber": 16,
+            "x": 106.35498046875,
+            "y": 442.8133850097656,
+            "width": 382.215087890625,
+            "height": 9.065948486328125
+          },
+          {
+            "pageNumber": 16,
+            "x": 106.35498046875,
+            "y": 454.6587829589844,
+            "width": 382.3584899902344,
+            "height": 9.16558837890625
+          },
+          {
+            "pageNumber": 16,
+            "x": 106.35499572753906,
+            "y": 466.61376953125,
+            "width": 383.03057861328125,
+            "height": 9.175537109375
+          },
+          {
+            "pageNumber": 16,
+            "x": 106.35498046875,
+            "y": 478.5687561035156,
+            "width": 383.1731872558594,
+            "height": 9.16558837890625
+          }
+        ],
+        "metadata": {
+          "chunkSize": 1200,
+          "overlap": 200
+        },
+        "retrievalMethod": "keyword",
+        "rrfScore": 0.015384615384615385,
+        "rerankScore": 2.0153846153846153
+      }
+    ]
+  }
+}
